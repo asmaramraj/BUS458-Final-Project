@@ -1,4 +1,4 @@
-
+e
 import streamlit as st
 import pandas as pd
 import pickle
@@ -36,13 +36,13 @@ reason = st.selectbox(
 
 fico_group = st.selectbox(
     "FICO Score Group",
-    ["poor", "fair", "good", "very_good",
+    ["poor", "fair", "good", "excellent",
      "Reference category"]
 )
 
 employment = st.selectbox(
     "Employment Status",
-    ["part_time", "unemployed", "Reference category"]
+    ["part_time", "unemployed", "full_time"]
 )
 
 sector = st.selectbox(
