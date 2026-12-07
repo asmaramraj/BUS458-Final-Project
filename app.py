@@ -25,12 +25,14 @@ bankrupt = st.selectbox(
 )
 
 # Categorical inputs
+
 reason = st.selectbox(
     "Loan Reason",
-    ["credit_card_refinancing", "debt_consolidation",
-     "home_improvement", "major_purchase", "other",
-     "Reference category"]
+    ["cover_an_unexpected_cost", "credit_card_refinancing",
+     "debt_conslidation", "home_improvement",
+     "major_purchase", "other"]
 )
+
 
 fico_group = st.selectbox(
     "FICO Score Group",
