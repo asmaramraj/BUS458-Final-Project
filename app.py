@@ -82,7 +82,6 @@ if st.button("Predict Approval"):
             data[column] = 1
 
     # Apply preprocessing
-    data = prep["imputer"].transform(data)
     data = prep["scaler"].transform(data)
 
     # Predict
